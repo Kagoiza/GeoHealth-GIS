@@ -1,0 +1,7 @@
+source,country,indicator_code,indicator_name,year,value,unit,notes
+world_bank,Kenya,SP.POP.TOTL,"Population, total",2024,56432944,,
+world_bank,Kenya,EN.POP.DNST,Population density (people per sq. km of land area),2023,95.2681371231706,,
+world_bank,Kenya,SP.URB.TOTL.IN.ZS,Urban population (% of total population),2024,31.8937831721599,,
+world_bank,Kenya,SH.STA.BASS.ZS,People using at least basic sanitation services (% of population),2024,40.8849654611543,,
+world_bank,Kenya,SH.H2O.BASW.ZS,People using at least basic drinking water services (% of population),2024,65.5965968528709,,
+world_bank,Kenya,EN.ATM.PM25.MC.M3,"PM2.5 air pollution, mean annual exposure",2020,24.3917906517518,,

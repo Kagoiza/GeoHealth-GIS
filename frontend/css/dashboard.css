@@ -1,0 +1,863 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f6f2;
+  --surface: #ffffff;
+  --surface-strong: #eef3f5;
+  --ink: #18211d;
+  --muted: #637068;
+  --line: #d6ddd7;
+  --green: #256b55;
+  --blue: #246b91;
+  --red: #b74035;
+  --amber: #b16b22;
+  --violet: #694a9f;
+  --shadow: 0 18px 45px rgba(24, 33, 29, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.dashboard-shell {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.side-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border-right: 1px solid var(--line);
+  background: #fbfcfa;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--blue);
+  color: #ffffff;
+  font-weight: 800;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0;
+  font-size: 20px;
+  line-height: 1.15;
+}
+
+h2 {
+  margin-bottom: 0;
+  font-size: 24px;
+}
+
+h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.eyebrow {
+  margin-bottom: 5px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.view-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-strong);
+}
+
+.tab-button,
+.secondary-button,
+.primary-button {
+  min-height: 38px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.tab-button.active {
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.control-group,
+.report-card,
+.insight-panel,
+.map-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.control-group {
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+}
+
+.control-group h2 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.control-group label {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+select {
+  width: 100%;
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--ink);
+  padding: 8px 10px;
+}
+
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 28px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.check-row input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--blue);
+}
+
+.api-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.api-list div {
+  display: grid;
+  gap: 2px;
+}
+
+.api-list dt,
+.api-list dd {
+  margin: 0;
+}
+
+.api-list dt {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.api-list dd {
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.secondary-button {
+  margin-top: auto;
+  border-color: var(--line);
+  background: var(--surface);
+}
+
+.control-group .secondary-button,
+.control-group .primary-button {
+  width: 100%;
+  margin-top: 0;
+}
+
+.primary-button {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.main-panel {
+  min-width: 0;
+  padding: 22px;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.monitor-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(130px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.monitor-card {
+  min-height: 86px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.monitor-card span,
+.monitor-card strong {
+  display: block;
+}
+
+.monitor-card span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.monitor-card strong {
+  margin-top: 9px;
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+.alert-banner {
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--green);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.alert-banner.warning {
+  border-left-color: var(--amber);
+  background: #fff8ef;
+}
+
+.alert-banner.critical {
+  border-left-color: var(--red);
+  background: #fff3f1;
+}
+
+.summary-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(130px, 1fr));
+  gap: 10px;
+}
+
+.summary-strip article {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.summary-strip strong,
+.summary-strip span {
+  display: block;
+}
+
+.summary-strip strong {
+  font-size: 18px;
+}
+
+.summary-strip span,
+.muted,
+.card-heading span {
+  color: var(--muted);
+}
+
+.summary-strip span,
+.card-heading span {
+  font-size: 12px;
+}
+
+.view-panel {
+  display: none;
+}
+
+.view-panel.active {
+  display: block;
+}
+
+.map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.map-card {
+  position: relative;
+  min-height: 710px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+#publicHealthMap {
+  width: 100%;
+  min-height: 710px;
+  height: 100%;
+  background: #e8eff0;
+}
+
+.map-legend {
+  position: absolute;
+  z-index: 500;
+  right: 14px;
+  bottom: 14px;
+  display: grid;
+  gap: 6px;
+  min-width: 210px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 10px 24px rgba(24, 33, 29, 0.1);
+  font-size: 12px;
+}
+
+.legend-ramp {
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #d7eff4, #74b9cf, #246b91);
+}
+
+.legend-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.insight-panel {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+  padding: 16px;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.metric-card {
+  min-height: 68px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fbfcfa;
+}
+
+.metric-card strong,
+.metric-card small {
+  display: block;
+}
+
+.metric-card strong {
+  font-size: 18px;
+}
+
+.metric-card small {
+  margin-top: 4px;
+  color: var(--muted);
+  line-height: 1.25;
+}
+
+.priority-list,
+.recent-list,
+.database-summary {
+  display: grid;
+  gap: 8px;
+}
+
+.priority-row,
+.recent-row {
+  display: grid;
+  gap: 5px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  text-align: left;
+}
+
+.priority-row {
+  grid-template-columns: 28px 1fr 56px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.priority-row.active {
+  border-color: var(--blue);
+  background: #e8f0f3;
+}
+
+.priority-row span:first-child {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.priority-row small,
+.recent-row small {
+  display: block;
+  color: var(--muted);
+}
+
+.database-summary {
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+}
+
+.database-stat,
+.database-row {
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.database-stat strong,
+.database-stat span,
+.database-row strong,
+.database-row small {
+  display: block;
+}
+
+.database-stat strong {
+  font-size: 20px;
+}
+
+.database-stat span,
+.database-row small {
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.database-row {
+  grid-column: span 2;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.surveillance-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.report-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.report-form label {
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.report-form input,
+.report-form textarea {
+  width: 100%;
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: #ffffff;
+  color: var(--ink);
+  resize: vertical;
+}
+
+.report-form .full-field,
+.report-form .primary-button,
+.report-form .form-status {
+  grid-column: 1 / -1;
+}
+
+.form-status {
+  min-height: 18px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.alert-row {
+  border-left: 4px solid var(--blue);
+}
+
+.alert-row.high {
+  border-left-color: var(--amber);
+}
+
+.alert-row.critical {
+  border-left-color: var(--red);
+}
+
+.report-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.report-actions h3 {
+  margin-bottom: 4px;
+}
+
+.report-card {
+  padding: 16px;
+}
+
+.report-card canvas {
+  display: block;
+  max-height: 130px;
+  width: 100%;
+}
+
+.report-card.wide {
+  grid-column: 1 / -1;
+}
+
+.card-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.card-heading h3 {
+  margin: 0;
+}
+
+.leaflet-control-layers,
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  color: var(--ink);
+}
+
+.county-popup {
+  display: grid;
+  gap: 6px;
+  min-width: 180px;
+}
+
+.county-popup strong {
+  font-size: 15px;
+}
+
+.county-popup dl {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+}
+
+.county-popup div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.county-popup dt,
+.county-popup dd {
+  margin: 0;
+}
+
+.county-popup dt {
+  color: var(--muted);
+}
+
+.county-popup dd {
+  font-weight: 700;
+}
+
+.epidemiology-shell .brand-mark {
+  background: var(--violet);
+}
+
+.epi-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.epi-map-card {
+  min-height: 620px;
+}
+
+#epidemiologyMap {
+  width: 100%;
+  min-height: 620px;
+  height: 100%;
+  background: #e8eff0;
+}
+
+.risk-chip {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  min-height: 24px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #e8f0f3;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.risk-chip.high {
+  background: #f7e4df;
+  color: var(--red);
+}
+
+.risk-chip.medium {
+  background: #f6eadb;
+  color: var(--amber);
+}
+
+.spread-arrow {
+  stroke: var(--red);
+  stroke-width: 2;
+  stroke-dasharray: 5 5;
+  opacity: 0.7;
+}
+
+.policy-shell .brand-mark {
+  background: var(--amber);
+}
+
+.policy-overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.policy-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 16px;
+  align-items: stretch;
+  margin-bottom: 16px;
+}
+
+.policy-map-card {
+  min-height: 560px;
+}
+
+#policyMap {
+  width: 100%;
+  min-height: 560px;
+  height: 100%;
+  background: #e8eff0;
+}
+
+.policy-brief {
+  display: grid;
+  gap: 10px;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+.policy-brief h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.policy-brief p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.allocation-meter {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--surface-strong);
+}
+
+.allocation-meter span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--blue);
+}
+
+.policy-tag {
+  display: inline-flex;
+  width: max-content;
+  min-height: 24px;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #e8f0f3;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.policy-tag.critical {
+  background: #f7e4df;
+  color: var(--red);
+}
+
+.policy-tag.vulnerable {
+  background: #f6eadb;
+  color: var(--amber);
+}
+
+@media (max-width: 1120px) {
+  .dashboard-shell,
+  .map-layout,
+  .report-grid,
+  .surveillance-grid,
+  .epi-grid,
+  .policy-grid,
+  .policy-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .side-panel {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .secondary-button {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 1180px) {
+  .monitor-grid {
+    grid-template-columns: repeat(2, minmax(130px, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .main-panel,
+  .side-panel {
+    padding: 14px;
+  }
+
+  .dashboard-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .summary-strip,
+  .metric-grid,
+  .database-summary,
+  .monitor-grid,
+  .report-form {
+    grid-template-columns: 1fr;
+  }
+
+  .report-form .full-field,
+  .report-form .primary-button,
+  .report-form .form-status {
+    grid-column: auto;
+  }
+
+  .database-row {
+    grid-column: auto;
+  }
+
+  .map-card,
+  #publicHealthMap,
+  #epidemiologyMap,
+  #policyMap {
+    min-height: 560px;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+
+  .side-panel,
+  .mapView,
+  .alert-banner,
+  .report-actions,
+  #mapView,
+  #surveillanceView {
+    display: none !important;
+  }
+
+  .dashboard-shell,
+  .main-panel,
+  .view-panel,
+  #reportView {
+    display: block !important;
+    min-height: auto;
+    padding: 0;
+  }
+
+  .report-card,
+  .monitor-card,
+  .summary-strip article {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+}

@@ -1,0 +1,20 @@
+Kenya GIS Data Validation Report
+================================
+Status: PASS
+Processed on: 2026-06-01
+Input folder: C:\Users\Kaggz\OneDrive\Desktop\Abbie\CAMPUS\SCI 400\GIS Project\backend\data\data_collected
+Output folder: C:\Users\Kaggz\OneDrive\Desktop\Abbie\CAMPUS\SCI 400\GIS Project\backend\data\data_processed
+
+GIS features: 47
+Indicator rows: 9
+Missing/denied data rows: 0
+
+Issues
+------
+- No validation issues found.
+
+Next actions
+------------
+- Fill missing World Bank values in backend/data/manual/world_bank_indicators.csv.
+- Re-run data collection if you need all 47 counties instead of a --max-locations test sample.
+- Add county-level disease cases before building choropleth or incidence maps.

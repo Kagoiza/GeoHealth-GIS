@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GeoHealth Policy Maker Dashboard</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <style>
+      /* ── extra policy-maker styles ─────────────────────────────────────── */
+      .policy-brief table { font-size: 12px; }
+      .policy-brief th, .policy-brief td {
+        padding: 5px 8px;
+        border: 1px solid var(--line);
+        text-align: left;
+      }
+      .policy-brief th { background: var(--surface-strong); font-weight: 700; }
+
+      .download-group {
+        display: grid;
+        gap: 8px;
+      }
+      .download-group .secondary-button {
+        width: 100%;
+        text-align: left;
+        padding: 8px 12px;
+        border-radius: 6px;
+        transition: background 0.15s;
+      }
+      .download-group .secondary-button:hover {
+        background: var(--surface-strong);
+      }
+      .download-group .secondary-button[disabled] {
+        cursor: wait;
+        opacity: 0.65;
+      }
+
+      #policyBriefPreview p,
+      #policyBriefPreview h4 {
+        margin-bottom: 6px;
+      }
+
+      .recent-row strong { font-size: 13px; }
+      .recent-row small  { font-size: 12px; line-height: 1.4; }
+    </style>
+  </head>
+  <body>
+    <main class="dashboard-shell policy-shell">
+      <aside class="side-panel">
+        <div class="brand-row">
+          <div class="brand-mark">PM</div>
+          <div>
+            <p class="eyebrow">Policy Maker</p>
+            <h1>National Health Strategy</h1>
+          </div>
+        </div>
+
+        <section class="control-group">
+          <h2>Planning Lens</h2>
+          <label for="policyDiseaseFilter">Disease focus</label>
+          <select id="policyDiseaseFilter">
+            <option value="malaria_incidence_per_1000_at_risk">Malaria</option>
+            <option value="tb_incidence_per_100k">Tuberculosis</option>
+            <option value="hiv_prevalence_adults_15_49_percent">HIV</option>
+          </select>
+
+          <label for="policyScenarioFilter">Resource scenario</label>
+          <select id="policyScenarioFilter">
+            <option value="balanced">Balanced national response</option>
+            <option value="hotspot">Critical hotspot surge</option>
+            <option value="vulnerable">Vulnerable population support</option>
+          </select>
+        </section>
+
+        <section class="control-group">
+          <h2>Strategic Layers</h2>
+          <label class="check-row"><input type="checkbox" id="policyHotspotToggle" checked> County boundaries (hotspot fill)</label>
+          <label class="check-row"><input type="checkbox" id="policyVulnerableToggle" checked> Vulnerable regions</label>
+          <label class="check-row"><input type="checkbox" id="policyResourceToggle" checked> Resource allocation</label>
+        </section>
+
+        <section class="control-group">
+          <h2>Downloads</h2>
+          <div class="download-group">
+            <button class="secondary-button" id="downloadBriefButton" type="button">Download report PDF</button>
+            <button class="secondary-button" id="downloadSnapshotButton" type="button">Download report snapshot</button>
+          </div>
+        </section>
+
+
+        <button class="secondary-button" id="policySignOutButton" type="button">Sign out</button>
+      </aside>
+
+      <section class="main-panel" id="policyReportExport">
+        <header class="dashboard-header">
+          <div>
+            <p class="eyebrow">Executive National Overview</p>
+            <h2>Policy, Resources and Critical Hotspots</h2>
+          </div>
+          <div class="summary-strip">
+            <article>
+              <strong id="nationalRiskScore">-</strong>
+              <span>National risk index</span>
+            </article>
+            <article>
+              <strong id="criticalCountyCount">0</strong>
+              <span>Critical counties</span>
+            </article>
+            <article>
+              <strong id="priorityBudgetShare">-</strong>
+              <span>Priority allocation</span>
+            </article>
+          </div>
+        </header>
+
+        <section class="monitor-grid" aria-label="Operational intelligence summary">
+          <article class="monitor-card">
+            <span>Reported Cases</span>
+            <strong id="policyReportedCases">0</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Public Alerts</span>
+            <strong id="policyAlertCount">0</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Epi Hotspots</span>
+            <strong id="policyHotspotReports">0</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Highest Affected</span>
+            <strong id="policyHighestAffected">-</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Highest Risk</span>
+            <strong id="policyHighestRisk">-</strong>
+          </article>
+        </section>
+
+        <section class="monitor-grid" aria-label="Budget-weighted priority briefs">
+          <article class="monitor-card">
+            <span>Budget-Weighted Priority Score</span>
+            <strong id="briefTopBudgetScore">-</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Top Funded County</span>
+            <strong id="briefTopBudgetCounty">-</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Disease Budget Share</span>
+            <strong id="briefDiseaseBudgetShare">-</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Counties Prioritised for Funding</span>
+            <strong id="briefFundedCountyCount">0</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Interventions Recommended</span>
+            <strong id="briefInterventionCount">0</strong>
+          </article>
+        </section>
+
+        <section class="policy-overview-grid">
+          <article class="report-card">
+            <div class="card-heading">
+              <h3>Highest Affected Areas</h3>
+              <span id="policyDiseaseLabel">Current focus</span>
+            </div>
+            <canvas id="nationalOverviewChart" height="190" style="width:100%;display:block;"></canvas>
+          </article>
+
+          <article class="report-card">
+            <div class="card-heading">
+              <h3>Cases by Disease</h3>
+              <span>Public health reports</span>
+            </div>
+            <canvas id="resourceDemandChart" height="190" style="width:100%;display:block;"></canvas>
+          </article>
+        </section>
+
+        <section class="report-card wide">
+          <div class="card-heading">
+            <h3>Budget-Weighted Intervention Priorities</h3>
+            <span id="budgetPriorityLabel">Risk × disease budget allocation</span>
+          </div>
+          <canvas id="budgetPriorityChart" height="220" style="width:100%;display:block;"></canvas>
+        </section>
+
+        <section class="policy-overview-grid">
+          <article class="report-card">
+            <div class="card-heading">
+              <h3>Recent Reports and Alerts</h3>
+              <span id="policyFeedStatus">Live feed</span>
+            </div>
+            <div class="recent-list" id="policyReportFeed"></div>
+          </article>
+
+          <article class="report-card">
+            <div class="card-heading">
+              <h3>Epidemiologist Hotspots</h3>
+              <span id="policyHotspotStatus">Submitted analysis</span>
+            </div>
+            <div class="recent-list" id="policyHotspotFeed"></div>
+          </article>
+        </section>
+
+        <div class="policy-grid">
+          <section class="map-card policy-map-card">
+            <div id="policyMap" aria-label="Policy maker strategic GIS map"></div>
+            <div class="map-legend" id="policyMapLegend"></div>
+          </section>
+
+          <aside class="insight-panel">
+            <section>
+              <h3>Strategic Priorities</h3>
+              <div class="recent-list" id="policyPriorityList">
+                <p class="muted" style="font-size:13px;">Loading county rankings…</p>
+              </div>
+            </section>
+
+            <section>
+              <h3>Resource Planning</h3>
+              <div class="recent-list" id="resourcePlanList">
+                <p class="muted" style="font-size:13px;">Loading resource plan…</p>
+              </div>
+            </section>
+          </aside>
+        </div>
+
+        <section class="report-card wide">
+          <div class="card-heading">
+            <h3>Policy Brief Preview</h3>
+            <span>Generated from GIS indicators &amp; national data</span>
+          </div>
+          <div class="policy-brief" id="policyBriefPreview">
+            <p class="muted" style="font-size:13px;">Generating policy brief from GIS data…</p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="js/decision__maker.js?v=20260720"></script>
+  </body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GeoHealth Epidemiologist Dashboard</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+  </head>
+  <body>
+    <main class="dashboard-shell epidemiology-shell">
+      <aside class="side-panel">
+        <div class="brand-row">
+          <div class="brand-mark">EP</div>
+          <div>
+            <p class="eyebrow">Epidemiologist</p>
+            <h1>Spatial Disease Analytics</h1>
+          </div>
+        </div>
+
+        <section class="control-group">
+          <h2>Analysis Filters</h2>
+          <label for="epiDiseaseFilter">Disease</label>
+          <select id="epiDiseaseFilter">
+            <option value="malaria_incidence_per_1000_at_risk">Malaria</option>
+            <option value="tb_incidence_per_100k">Tuberculosis</option>
+            <option value="hiv_prevalence_adults_15_49_percent">HIV</option>
+          </select>
+
+          <label for="epiCountyFilter">County focus</label>
+          <select id="epiCountyFilter">
+            <option value="all">All counties</option>
+          </select>
+        </section>
+
+        <section class="control-group">
+          <h2>Spatial Layers</h2>
+          <label class="check-row"><input type="checkbox" id="epiHeatToggle" checked> KDE heatmap</label>
+          <label class="check-row"><input type="checkbox" id="epiSpreadToggle" checked> Spread vectors</label>
+          <label class="check-row"><input type="checkbox" id="epiRiskToggle" checked> County boundaries (risk fill)</label>
+          <label class="check-row"><input type="checkbox" id="epiClusterToggle" checked> County clusters</label>
+        </section>
+
+        <section class="control-group">
+          <h2>Hotspot Workflow</h2>
+          <button class="secondary-button" id="analyzeHotspotsButton" type="button">Analyze reports</button>
+          <button class="primary-button" id="submitHotspotsButton" type="button">Submit hotspots</button>
+          <button class="secondary-button" id="refreshHealthDataButton" type="button">Refresh health APIs</button>
+          <p class="form-status" id="epiWorkflowStatus"></p>
+        </section>
+
+        <button class="secondary-button" id="epiSignOutButton" type="button">Sign out</button>
+      </aside>
+
+      <section class="main-panel">
+        <header class="dashboard-header">
+          <div>
+            <p class="eyebrow">Kenya Epidemiological Intelligence</p>
+            <h2>Spread Patterns, Forecasting and Progression</h2>
+          </div>
+          <div class="summary-strip">
+            <article>
+              <strong id="epiHotspotCount">0</strong>
+              <span>High risk zones</span>
+            </article>
+            <article>
+              <strong id="epiGrowthSignal">-</strong>
+              <span>4-week forecast</span>
+            </article>
+            <article>
+              <strong id="epiLeadingCounty">-</strong>
+              <span>Leading spread node</span>
+            </article>
+          </div>
+        </header>
+
+        <div class="epi-grid">
+          <section class="map-card epi-map-card">
+            <div id="epidemiologyMap" aria-label="Epidemiology spatial analysis map"></div>
+            <div class="map-legend" id="epiMapLegend"></div>
+          </section>
+
+          <aside class="insight-panel">
+            <section>
+              <h3 id="epiCountyName">Spatial profile</h3>
+              <p id="epiCountySummary" class="muted">Select a county or risk zone to inspect spread signals.</p>
+              <div class="metric-grid" id="epiCountyMetrics"></div>
+            </section>
+
+            <section>
+              <h3>Risk Zone Prediction</h3>
+              <div class="priority-list" id="epiRiskList"></div>
+            </section>
+          </aside>
+
+          <article class="report-card wide">
+            <div class="card-heading">
+              <h3>Incidence Rate Trend and Forecast</h3>
+              <span id="epiForecastLabel">Observed index + 4-week forecast</span>
+            </div>
+            <canvas id="incidenceChart" height="180"></canvas>
+          </article>
+
+          <article class="report-card">
+            <div class="card-heading">
+              <h3>Disease Progression</h3>
+              <span>Susceptible to recovery stages</span>
+            </div>
+            <canvas id="progressionChart" height="190"></canvas>
+          </article>
+
+          <article class="report-card">
+            <div class="card-heading">
+              <h3>Spatial Pattern Clusters</h3>
+              <span>County similarity groups</span>
+            </div>
+            <div class="recent-list" id="spatialPatternList"></div>
+          </article>
+
+          <article class="report-card">
+            <div class="card-heading">
+              <h3>Public Officer Reports</h3>
+              <span id="epiReportStatus">Loading reports</span>
+            </div>
+            <div class="recent-list" id="incomingReportList"></div>
+          </article>
+
+          <article class="report-card">
+            <div class="card-heading">
+              <h3>Candidate Hotspots (Preview)</h3>
+              <span id="hotspotPreviewStatus">Run analysis to preview</span>
+            </div>
+            <div class="recent-list" id="hotspotPreviewList"></div>
+          </article>
+
+          <article class="report-card">
+            <div class="card-heading">
+              <h3>Submitted Hotspots</h3>
+              <span id="submittedHotspotStatus">Latest analysis</span>
+            </div>
+            <div class="recent-list" id="submittedHotspotList"></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="js/epidemiologist.js"></script>
+  </body>
+</html>

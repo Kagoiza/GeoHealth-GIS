@@ -1,0 +1,10 @@
+source,country,indicator_code,indicator_key,indicator_name,year,value,unit,notes
+who_gho,Kenya,MDG_0000000029,tb_incidence_per_100k,"Tuberculosis incidence per 100,000 population",2024,3,,3 [2.7 - 3.4]
+who_gho,Kenya,MALARIA_EST_INCIDENCE,malaria_incidence_per_1000_at_risk,"Malaria incidence per 1,000 population at risk",2024,74.1683085,,74.17 [37.31-131.02]
+who_gho,Kenya,WHS3_49,hiv_prevalence_adults_15_49_percent,HIV prevalence among adults aged 15-49 (%),2018,0,,0
+world_bank,Kenya,SP.POP.TOTL,population_total,"Population, total",2024,56432944,,
+world_bank,Kenya,EN.POP.DNST,population_density_per_sq_km,Population density (people per sq. km of land area),2023,95.2681371231706,,
+world_bank,Kenya,SP.URB.TOTL.IN.ZS,urban_population_percent,Urban population (% of total population),2024,31.8937831721599,,
+world_bank,Kenya,SH.STA.BASS.ZS,basic_sanitation_percent,People using at least basic sanitation services (% of population),2024,40.8849654611543,,
+world_bank,Kenya,SH.H2O.BASW.ZS,basic_drinking_water_percent,People using at least basic drinking water services (% of population),2024,65.5965968528709,,
+world_bank,Kenya,EN.ATM.PM25.MC.M3,pm25_mean_annual_exposure,"PM2.5 air pollution, mean annual exposure",2020,24.3917906517518,,

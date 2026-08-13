@@ -1,0 +1,4 @@
+source,country,indicator_code,indicator_name,year,value,unit,notes
+who_gho,Kenya,MDG_0000000029,"Tuberculosis incidence per 100,000 population",2024,3.0,,3 [2.7 - 3.4]
+who_gho,Kenya,MALARIA_EST_INCIDENCE,"Malaria incidence per 1,000 population at risk",2024,74.1683085,,74.17 [37.31-131.02]
+who_gho,Kenya,WHS3_49,HIV prevalence among adults aged 15-49 (%),2018,0.0,,0

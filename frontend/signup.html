@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  <!-- Information about the page -->
+  <!-- Meta tags for character encoding and responsive design -->
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/> <!-- Make webpage responsive on mobile phones -->
+  <title>GeoHealth – Create Account</title>
+
+  <!-- Import external font -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/signup.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!--
+       LEFT PANEL - Brand Identity & Role Cards
+        -->
+  <aside class="left">
+
+    <!-- Brand Logo -->
+    <div class="brand">
+      <div class="brand-icon">
+        <!-- Globe/health icon SVG -->
+        <svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M12 2a10 10 0 0 1 10 10"/>
+          <path d="M2 12A10 10 0 0 0 12 22"/>
+          <path d="M12 2v4M12 18v4M2 12H6M18 12h4"/>
+        </svg>
+      </div>
+      <span class="brand-name">Geo<span>Health</span></span>
+    </div>
+
+    <!-- Role Preview Cards - show users what each role does -->
+    <div class="role-cards" id="rolePreviews">
+
+      <!-- Public Health Official -->
+      <div class="role-card" id="previewPublic">
+        <div class="role-icon green">
+          <svg viewBox="0 0 24 24">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+        <div class="role-text">
+          <h4>Public Health Official</h4>
+          <p>Operational Disease Monitoring</p>
+        </div>
+      </div>
+
+      <!-- Epidemiologist -->
+      <div class="role-card" id="previewEpi">
+        <div class="role-icon blue">
+          <svg viewBox="0 0 24 24">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <div class="role-text">
+          <h4>Epidemiologist</h4>
+          <p>Spatial Analysis; Prediction</p>
+        </div>
+      </div>
+
+      <!-- Policy Maker -->
+      <div class="role-card" id="previewPolicy">
+        <div class="role-icon purple">
+          <svg viewBox="0 0 24 24">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+            <polyline points="10 9 9 9 8 9"/>
+          </svg>
+        </div>
+        <div class="role-text">
+          <h4>Policy Maker</h4>
+          <p>Influence Decision Making</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer note -->
+    <div class="left-footer">
+      Secure · HIPAA-aligned
+    </div>
+  </aside>
+
+  <!--
+       RIGHT PANEL - Registration Form
+       -->
+  <main class="right">
+    <div class="form-card">
+
+      <!-- Form Header -->
+      <div class="form-header">
+        <h2>Create account</h2>
+        <p>Already registered? <a href="signin.html">Sign in</a></p>
+      </div>
+
+      <!-- Progress Indicator -->
+      <div class="progress-label" id="progressLabel">Step 1 of 2 — Personal details</div>
+      <div class="progress-bar">
+        <div class="step active" id="step1bar"></div>
+        <div class="step" id="step2bar"></div>
+      </div>
+
+      <!-- Alert containers for success/error messages -->
+      <div class="alert error"   id="signupAlert"></div>
+      <div class="alert success" id="signupSuccess"></div>
+
+      <!-- Registration Form -->
+      <form id="signupForm" novalidate>
+
+        <!--
+             STEP 1 - Personal & Professional Details
+              -->
+        <div id="stepOne">
+
+          <!-- Full Name -->
+          <div class="field" id="f-fullname">
+            <label for="fullname">Full name</label>
+            <div class="input-wrap">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+              <input type="text" id="fullName" name="fullname" placeholder="Full Name" required
+                     pattern="[A-Za-z\s'-]+" title="Full name may only contain letters." autocomplete="name"/>
+            </div>
+            <span class="field-error">Full name is required.</span>
+          </div>
+
+          <!-- Email & Phone (two-column) -->
+          <div class="two-col">
+
+            <!-- Email -->
+            <div class="field" id="f-email">
+              <label for="email">Email address</label>
+              <div class="input-wrap">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m2 7 10 7 10-7"/>
+                </svg>
+                <input type="email" id="email" name="email" placeholder="email@org.go.ke" autocomplete="email" required/>
+              </div>
+              <span class="field-error">Please enter a valid email.</span>
+            </div>
+
+            <!-- Phone -->
+            <div class="field" id="f-phone">
+              <label for="phone">Phone number</label>
+              <div class="input-wrap">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.44 12 19.79 19.79 0 0 1 1.17 3.28 2 2 0 0 1 3.13 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16.92z"/>
+                </svg>
+                <input type="tel" id="phone" name="phone" placeholder="0712345678" autocomplete="tel" required pattern="[0-9]{10,15}" title="Phone number must contain only digits (10-15 numbers)."
+                />
+              </div>
+              <span class="field-error">Please enter a valid phone number.</span>
+            </div>
+          </div>
+
+          <!-- Registration/Staff Number -->
+          <div class="field" id="f-registration-number">
+            <label for="registrationNumber">Registration / Staff Number</label>
+            <div class="input-wrap">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <path d="M16 2v4M8 2v4M3 10h18"/>
+              </svg>
+              <input type="text" id="registrationNumber" name="registrationNumber" placeholder="e.g. MOH-12345" autocomplete="off"/>
+            </div>
+            <span class="field-error">Registration number is required.</span>
+          </div>
+
+          <!-- Institution & County (two-column) -->
+          <div class="two-col">
+
+            <!-- Institution -->
+            <div class="field" id="f-institution">
+              <label for="institution">Institution</label>
+              <div class="input-wrap">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3"/>
+                </svg>
+                <input type="text" id="institution" name="institution" placeholder="Ministry / Hospital" autocomplete="organization"/>
+              </div>
+              <span class="field-error">Institution is required.</span>
+            </div>
+
+            <!-- County (Dropdown) -->
+            <div class="field" id="f-county">
+              <label for="county">County</label>
+              <div class="input-wrap">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <select id="county" name="county">
+                  <option value="" disabled selected>Select county…</option>
+                  <!-- All 47 Kenyan counties -->
+                  <option>Baringo</option><option>Bomet</option><option>Bungoma</option>
+                  <option>Busia</option><option>Elgeyo-Marakwet</option><option>Embu</option>
+                  <option>Garissa</option><option>Homa Bay</option><option>Isiolo</option>
+                  <option>Kajiado</option><option>Kakamega</option><option>Kericho</option>
+                  <option>Kiambu</option><option>Kilifi</option><option>Kirinyaga</option>
+                  <option>Kisii</option><option>Kisumu</option><option>Kitui</option>
+                  <option>Kwale</option><option>Laikipia</option><option>Lamu</option>
+                  <option>Machakos</option><option>Makueni</option><option>Mandera</option>
+                  <option>Marsabit</option><option>Meru</option><option>Migori</option>
+                  <option>Mombasa</option><option>Murang'a</option><option>Nairobi</option>
+                  <option>Nakuru</option><option>Nandi</option><option>Narok</option>
+                  <option>Nyamira</option><option>Nyandarua</option><option>Nyeri</option>
+                  <option>Samburu</option><option>Siaya</option><option>Taita-Taveta</option>
+                  <option>Tana River</option><option>Tharaka-Nithi</option><option>Trans Nzoia</option>
+                  <option>Turkana</option><option>Uasin Gishu</option><option>Vihiga</option>
+                  <option>Wajir</option><option>West Pokot</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 24 24">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </div>
+              <span class="field-error">Please select a county.</span>
+            </div>
+          </div>
+
+          <!-- Role (Dropdown with dynamic badge) -->
+          <div class="field" id="f-role">
+            <label for="role">Role</label>
+            <div class="input-wrap">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              <select id="role" name="role" onchange="onRoleChange(this.value)">
+                <option value="" disabled selected>Select your role…</option>
+                <option value="public_health_official">Public Health Official</option>
+                <option value="epidemiologist">Epidemiologist</option>
+                <option value="policy_maker">Policy Maker</option>
+              </select>
+              <svg class="select-chevron" viewBox="0 0 24 24">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </div>
+            <span class="field-error">Please select a role.</span>
+
+            <!-- Dynamic role badge (shows after selection) -->
+            <div class="role-badge" id="roleBadge"></div>
+          </div>
+
+          <!-- Continue to Step 2 -->
+          <button type="button" class="btn-primary" onclick="goStep2()">Continue →</button>
+
+        </div><!-- /stepOne -->
+
+        <!--
+             STEP 2 - Password Creation
+              -->
+        <div id="stepTwo" style="display:none">
+
+          <!-- Password Field with Strength Meter -->
+          <div class="field" id="f-password">
+            <label for="password">Password</label>
+            <div class="input-wrap">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="3" y="11" width="18" height="11" rx="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+              <input type="password" id="password" name="password" placeholder="Min. 8 characters"
+                     autocomplete="new-password" minlength="8"  pattern="^(?=.*[A-Z])(?=.*[^A-Za-z0-9]).{8,}$"  title="Password must be at least 8 characters long, contain at least one uppercase letter and one special character." oninput="checkStrength(this.value)"/>
+              <!-- Password visibility toggle -->
+              <button type="button" class="toggle-pw" aria-label="Toggle password" onclick="togglePw('password',this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+            <!-- Strength meter bars -->
+            <div class="strength-wrap">
+              <div class="strength-bars">
+                <div class="strength-bar" id="sb1"></div>
+                <div class="strength-bar" id="sb2"></div>
+                <div class="strength-bar" id="sb3"></div>
+                <div class="strength-bar" id="sb4"></div>
+              </div>
+              <div class="strength-label" id="strengthLabel">Enter a password</div>
+            </div>
+            <span class="field-error">Password must be at least 8 characters.</span>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="field" id="f-confirm">
+            <label for="confirm">Confirm password</label>
+            <div class="input-wrap">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="3" y="11" width="18" height="11" rx="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+              <input type="password" id="confirm" name="confirm" placeholder="Re-enter password"
+                     autocomplete="new-password"/>
+              <!-- Confirm password visibility toggle -->
+              <button type="button" class="toggle-pw" aria-label="Toggle confirm" onclick="togglePw('confirm',this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+            <span class="field-error">Passwords do not match.</span>
+          </div>
+
+          <!-- Terms & Conditions -->
+          <div class="terms-row" id="f-terms">
+            <input type="checkbox" id="terms" name="terms"/>
+            <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+          </div>
+
+          <!-- Submit & Back buttons -->
+          <button type="submit" class="btn-primary">Create Account</button>
+          <button type="button" class="btn-primary"
+                  style="background:var(--navy-mid);box-shadow:none;border:1.5px solid var(--line);color:var(--muted)"
+                  onclick="goStep1()">← Back</button>
+
+        </div><!-- /stepTwo -->
+
+      </form>
+    </div>
+  </main>
+</div>
+
+<script src="js/signup.js?v=20260720"></script>
+</body>
+</html>

@@ -1,0 +1,1844 @@
+{
+  "type": "FeatureCollection",
+  "name": "kenya_gis_points_clean",
+  "metadata": {
+    "processed_on": "2026-06-01",
+    "source_folder": "C:\\Users\\Kaggz\\OneDrive\\Desktop\\Abbie\\CAMPUS\\SCI 400\\GIS Project\\backend\\data\\data_collected",
+    "record_count": 47
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.9467,
+          0.6693
+        ]
+      },
+      "properties": {
+        "name": "Baringo",
+        "county": "Baringo",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 21.679,
+        "t2m_min": 20.25,
+        "t2m_max": 22.7,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 4.357,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 17.68,
+        "rh2m_days": 26,
+        "rh2m_mean": 67.861,
+        "rh2m_min": 56.12,
+        "rh2m_max": 81.49,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 35.9467,
+        "latitude": 0.6693
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3416,
+          -0.7813
+        ]
+      },
+      "properties": {
+        "name": "Bomet",
+        "county": "Bomet",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 16.168,
+        "t2m_min": 14.64,
+        "t2m_max": 17.41,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 4.979,
+        "prectotcorr_min": 0.29,
+        "prectotcorr_max": 16.49,
+        "rh2m_days": 26,
+        "rh2m_mean": 85.412,
+        "rh2m_min": 79.01,
+        "rh2m_max": 89.92,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 35.3416,
+        "latitude": -0.7813
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.5606,
+          0.5635
+        ]
+      },
+      "properties": {
+        "name": "Bungoma",
+        "county": "Bungoma",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 20.746,
+        "t2m_min": 18.08,
+        "t2m_max": 21.56,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 7.693,
+        "prectotcorr_min": 0.72,
+        "prectotcorr_max": 23.45,
+        "rh2m_days": 26,
+        "rh2m_mean": 83.095,
+        "rh2m_min": 75.15,
+        "rh2m_max": 93.31,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.5606,
+        "latitude": 0.5635
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.1115,
+          0.4608
+        ]
+      },
+      "properties": {
+        "name": "Busia",
+        "county": "Busia",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 20.746,
+        "t2m_min": 18.08,
+        "t2m_max": 21.56,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 7.693,
+        "prectotcorr_min": 0.72,
+        "prectotcorr_max": 23.45,
+        "rh2m_days": 26,
+        "rh2m_mean": 83.095,
+        "rh2m_min": 75.15,
+        "rh2m_max": 93.31,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.1115,
+        "latitude": 0.4608
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5366,
+          0.8022
+        ]
+      },
+      "properties": {
+        "name": "Elgeyo-Marakwet",
+        "county": "Elgeyo-Marakwet",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 21.157,
+        "t2m_min": 19.15,
+        "t2m_max": 22.75,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 4.785,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 22.07,
+        "rh2m_days": 26,
+        "rh2m_mean": 71.85,
+        "rh2m_min": 56.2,
+        "rh2m_max": 86.57,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 35.5366,
+        "latitude": 0.8022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4574,
+          -0.5399
+        ]
+      },
+      "properties": {
+        "name": "Embu",
+        "county": "Embu",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.461,
+        "t2m_min": 18.53,
+        "t2m_max": 20.29,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 3.053,
+        "prectotcorr_min": 0.66,
+        "prectotcorr_max": 8.21,
+        "rh2m_days": 26,
+        "rh2m_mean": 79.495,
+        "rh2m_min": 71.86,
+        "rh2m_max": 87.44,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 37.4574,
+        "latitude": -0.5399
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6461,
+          -0.4532
+        ]
+      },
+      "properties": {
+        "name": "Garissa",
+        "county": "Garissa",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 27.705,
+        "t2m_min": 26.44,
+        "t2m_max": 28.26,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 0.854,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 5.39,
+        "rh2m_days": 26,
+        "rh2m_mean": 65.54,
+        "rh2m_min": 59.17,
+        "rh2m_max": 77.58,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 39.6461,
+        "latitude": -0.4532
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.4571,
+          -0.5273
+        ]
+      },
+      "properties": {
+        "name": "Homa Bay",
+        "county": "Homa Bay",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 22.391,
+        "t2m_min": 18.92,
+        "t2m_max": 23.35,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 5.625,
+        "prectotcorr_min": 0.26,
+        "prectotcorr_max": 25.76,
+        "rh2m_days": 26,
+        "rh2m_mean": 76.597,
+        "rh2m_min": 71.5,
+        "rh2m_max": 89.06,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.4571,
+        "latitude": -0.5273
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5822,
+          0.3546
+        ]
+      },
+      "properties": {
+        "name": "Isiolo",
+        "county": "Isiolo",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 22.888,
+        "t2m_min": 21.95,
+        "t2m_max": 23.83,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.86,
+        "prectotcorr_min": 0.01,
+        "prectotcorr_max": 9.71,
+        "rh2m_days": 26,
+        "rh2m_mean": 65.278,
+        "rh2m_min": 58.01,
+        "rh2m_max": 76.11,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 37.5822,
+        "latitude": 0.3546
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.7819,
+          -2.0981
+        ]
+      },
+      "properties": {
+        "name": "Kajiado",
+        "county": "Kajiado",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 20.82,
+        "t2m_min": 20.04,
+        "t2m_max": 21.32,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.788,
+        "prectotcorr_min": 0.08,
+        "prectotcorr_max": 7.22,
+        "rh2m_days": 26,
+        "rh2m_mean": 73.393,
+        "rh2m_min": 63.53,
+        "rh2m_max": 83.22,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 36.7819,
+        "latitude": -2.0981
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7519,
+          0.2827
+        ]
+      },
+      "properties": {
+        "name": "Kakamega",
+        "county": "Kakamega",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 18.848,
+        "t2m_min": 16.6,
+        "t2m_max": 19.69,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 6.977,
+        "prectotcorr_min": 0.06,
+        "prectotcorr_max": 18.01,
+        "rh2m_days": 26,
+        "rh2m_mean": 79.908,
+        "rh2m_min": 66.02,
+        "rh2m_max": 90.82,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.7519,
+        "latitude": 0.2827
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2863,
+          -0.3689
+        ]
+      },
+      "properties": {
+        "name": "Kericho",
+        "county": "Kericho",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.335,
+        "t2m_min": 16.7,
+        "t2m_max": 20.14,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 9.046,
+        "prectotcorr_min": 0.31,
+        "prectotcorr_max": 47.71,
+        "rh2m_days": 26,
+        "rh2m_mean": 82.115,
+        "rh2m_min": 74.54,
+        "rh2m_max": 93.09,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 35.2863,
+        "latitude": -0.3689
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.8681,
+          -1.0314
+        ]
+      },
+      "properties": {
+        "name": "Kiambu",
+        "county": "Kiambu",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 17.893,
+        "t2m_min": 16.68,
+        "t2m_max": 18.79,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 3.132,
+        "prectotcorr_min": 0.37,
+        "prectotcorr_max": 9.14,
+        "rh2m_days": 26,
+        "rh2m_mean": 83.788,
+        "rh2m_min": 79.43,
+        "rh2m_max": 89.11,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 36.8681,
+        "latitude": -1.0314
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.9093,
+          -3.5107
+        ]
+      },
+      "properties": {
+        "name": "Kilifi",
+        "county": "Kilifi",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 27.149,
+        "t2m_min": 26.2,
+        "t2m_max": 27.63,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 5.121,
+        "prectotcorr_min": 0.48,
+        "prectotcorr_max": 19.36,
+        "rh2m_days": 26,
+        "rh2m_mean": 78.957,
+        "rh2m_min": 73.82,
+        "rh2m_max": 84.21,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 39.9093,
+        "latitude": -3.5107
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3827,
+          -0.6591
+        ]
+      },
+      "properties": {
+        "name": "Kirinyaga",
+        "county": "Kirinyaga",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.461,
+        "t2m_min": 18.53,
+        "t2m_max": 20.29,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 3.053,
+        "prectotcorr_min": 0.66,
+        "prectotcorr_max": 8.21,
+        "rh2m_days": 26,
+        "rh2m_mean": 79.495,
+        "rh2m_min": 71.86,
+        "rh2m_max": 87.44,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 37.3827,
+        "latitude": -0.6591
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7796,
+          -0.6773
+        ]
+      },
+      "properties": {
+        "name": "Kisii",
+        "county": "Kisii",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.335,
+        "t2m_min": 16.7,
+        "t2m_max": 20.14,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 9.046,
+        "prectotcorr_min": 0.31,
+        "prectotcorr_max": 47.71,
+        "rh2m_days": 26,
+        "rh2m_mean": 82.115,
+        "rh2m_min": 74.54,
+        "rh2m_max": 93.09,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.7796,
+        "latitude": -0.6773
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.768,
+          -0.0917
+        ]
+      },
+      "properties": {
+        "name": "Kisumu",
+        "county": "Kisumu",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.828,
+        "t2m_min": 17.16,
+        "t2m_max": 20.53,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 10.495,
+        "prectotcorr_min": 0.15,
+        "prectotcorr_max": 44.75,
+        "rh2m_days": 26,
+        "rh2m_mean": 79.517,
+        "rh2m_min": 69.09,
+        "rh2m_max": 91.1,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.768,
+        "latitude": -0.0917
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.0106,
+          -1.3669
+        ]
+      },
+      "properties": {
+        "name": "Kitui",
+        "county": "Kitui",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 23.563,
+        "t2m_min": 22.12,
+        "t2m_max": 24.67,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 0.962,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 12.24,
+        "rh2m_days": 26,
+        "rh2m_mean": 71.097,
+        "rh2m_min": 65.78,
+        "rh2m_max": 79.61,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 38.0106,
+        "latitude": -1.3669
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.4606,
+          -4.1816
+        ]
+      },
+      "properties": {
+        "name": "Kwale",
+        "county": "Kwale",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 25.154,
+        "t2m_min": 24.09,
+        "t2m_max": 25.9,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 2.555,
+        "prectotcorr_min": 0.41,
+        "prectotcorr_max": 9.94,
+        "rh2m_days": 26,
+        "rh2m_mean": 83.273,
+        "rh2m_min": 78.06,
+        "rh2m_max": 90.28,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 39.4606,
+        "latitude": -4.1816
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.7819,
+          0.3606
+        ]
+      },
+      "properties": {
+        "name": "Laikipia",
+        "county": "Laikipia",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 20.522,
+        "t2m_min": 19.56,
+        "t2m_max": 21.4,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 3.642,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 17.05,
+        "rh2m_days": 26,
+        "rh2m_mean": 68.958,
+        "rh2m_min": 58.63,
+        "rh2m_max": 80.89,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 36.7819,
+        "latitude": 0.3606
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.902,
+          -2.2696
+        ]
+      },
+      "properties": {
+        "name": "Lamu",
+        "county": "Lamu",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 27.455,
+        "t2m_min": 26.63,
+        "t2m_max": 27.83,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 4.799,
+        "prectotcorr_min": 0.31,
+        "prectotcorr_max": 15.19,
+        "rh2m_days": 26,
+        "rh2m_mean": 77.922,
+        "rh2m_min": 72.94,
+        "rh2m_max": 83.34,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 40.902,
+        "latitude": -2.2696
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2634,
+          -1.5177
+        ]
+      },
+      "properties": {
+        "name": "Machakos",
+        "county": "Machakos",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 20.828,
+        "t2m_min": 19.8,
+        "t2m_max": 21.63,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.21,
+        "prectotcorr_min": 0.04,
+        "prectotcorr_max": 7.07,
+        "rh2m_days": 26,
+        "rh2m_mean": 76.527,
+        "rh2m_min": 66.57,
+        "rh2m_max": 85.28,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 37.2634,
+        "latitude": -1.5177
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8937,
+          -2.2559
+        ]
+      },
+      "properties": {
+        "name": "Makueni",
+        "county": "Makueni",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 23.59,
+        "t2m_min": 22.18,
+        "t2m_max": 24.83,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.046,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 10.04,
+        "rh2m_days": 26,
+        "rh2m_mean": 71.899,
+        "rh2m_min": 66.47,
+        "rh2m_max": 82.76,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 37.8937,
+        "latitude": -2.2559
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.8569,
+          3.9373
+        ]
+      },
+      "properties": {
+        "name": "Mandera",
+        "county": "Mandera",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 30.02,
+        "t2m_min": 28.1,
+        "t2m_max": 30.91,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.608,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 6.76,
+        "rh2m_days": 26,
+        "rh2m_mean": 55.259,
+        "rh2m_min": 48.59,
+        "rh2m_max": 65.71,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 41.8569,
+        "latitude": 3.9373
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9785,
+          2.4426
+        ]
+      },
+      "properties": {
+        "name": "Marsabit",
+        "county": "Marsabit",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 27.528,
+        "t2m_min": 26.01,
+        "t2m_max": 28.34,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 0.553,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 3.05,
+        "rh2m_days": 26,
+        "rh2m_mean": 58.948,
+        "rh2m_min": 50.34,
+        "rh2m_max": 72.4,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 37.9785,
+        "latitude": 2.4426
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.8088,
+          0.3557
+        ]
+      },
+      "properties": {
+        "name": "Meru",
+        "county": "Meru",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 22.888,
+        "t2m_min": 21.95,
+        "t2m_max": 23.83,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.86,
+        "prectotcorr_min": 0.01,
+        "prectotcorr_max": 9.71,
+        "rh2m_days": 26,
+        "rh2m_mean": 65.278,
+        "rh2m_min": 58.01,
+        "rh2m_max": 76.11,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 37.8088,
+        "latitude": 0.3557
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.4731,
+          -1.0634
+        ]
+      },
+      "properties": {
+        "name": "Migori",
+        "county": "Migori",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 21.045,
+        "t2m_min": 17.51,
+        "t2m_max": 21.96,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 4.248,
+        "prectotcorr_min": 0.2,
+        "prectotcorr_max": 10.02,
+        "rh2m_days": 26,
+        "rh2m_mean": 80.425,
+        "rh2m_min": 72.85,
+        "rh2m_max": 94.62,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.4731,
+        "latitude": -1.0634
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6682,
+          -4.0435
+        ]
+      },
+      "properties": {
+        "name": "Mombasa",
+        "county": "Mombasa",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 25.154,
+        "t2m_min": 24.09,
+        "t2m_max": 25.9,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 2.555,
+        "prectotcorr_min": 0.41,
+        "prectotcorr_max": 9.94,
+        "rh2m_days": 26,
+        "rh2m_mean": 83.273,
+        "rh2m_min": 78.06,
+        "rh2m_max": 90.28,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 39.6682,
+        "latitude": -4.0435
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.04,
+          -0.7839
+        ]
+      },
+      "properties": {
+        "name": "Muranga",
+        "county": "Muranga",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 17.893,
+        "t2m_min": 16.68,
+        "t2m_max": 18.79,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 3.132,
+        "prectotcorr_min": 0.37,
+        "prectotcorr_max": 9.14,
+        "rh2m_days": 26,
+        "rh2m_mean": 83.788,
+        "rh2m_min": 79.43,
+        "rh2m_max": 89.11,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 37.04,
+        "latitude": -0.7839
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.8172,
+          -1.2864
+        ]
+      },
+      "properties": {
+        "name": "Nairobi",
+        "county": "Nairobi",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.483,
+        "t2m_min": 18.49,
+        "t2m_max": 20.12,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.853,
+        "prectotcorr_min": 0.09,
+        "prectotcorr_max": 8.04,
+        "rh2m_days": 26,
+        "rh2m_mean": 77.246,
+        "rh2m_min": 71.43,
+        "rh2m_max": 85.25,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 36.8172,
+        "latitude": -1.2864
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.08,
+          -0.3031
+        ]
+      },
+      "properties": {
+        "name": "Nakuru",
+        "county": "Nakuru",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 15.527,
+        "t2m_min": 14.66,
+        "t2m_max": 16.74,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 8.143,
+        "prectotcorr_min": 0.21,
+        "prectotcorr_max": 38.88,
+        "rh2m_days": 26,
+        "rh2m_mean": 83.95,
+        "rh2m_min": 77.74,
+        "rh2m_max": 89.09,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 36.08,
+        "latitude": -0.3031
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.1269,
+          0.1836
+        ]
+      },
+      "properties": {
+        "name": "Nandi",
+        "county": "Nandi",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.828,
+        "t2m_min": 17.16,
+        "t2m_max": 20.53,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 10.495,
+        "prectotcorr_min": 0.15,
+        "prectotcorr_max": 44.75,
+        "rh2m_days": 26,
+        "rh2m_mean": 79.517,
+        "rh2m_min": 69.09,
+        "rh2m_max": 91.1,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 35.1269,
+        "latitude": 0.1836
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8776,
+          -1.1041
+        ]
+      },
+      "properties": {
+        "name": "Narok",
+        "county": "Narok",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 16.168,
+        "t2m_min": 14.64,
+        "t2m_max": 17.41,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 4.979,
+        "prectotcorr_min": 0.29,
+        "prectotcorr_max": 16.49,
+        "rh2m_days": 26,
+        "rh2m_mean": 85.412,
+        "rh2m_min": 79.01,
+        "rh2m_max": 89.92,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 35.8776,
+        "latitude": -1.1041
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9341,
+          -0.5669
+        ]
+      },
+      "properties": {
+        "name": "Nyamira",
+        "county": "Nyamira",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.335,
+        "t2m_min": 16.7,
+        "t2m_max": 20.14,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 9.046,
+        "prectotcorr_min": 0.31,
+        "prectotcorr_max": 47.71,
+        "rh2m_days": 26,
+        "rh2m_mean": 82.115,
+        "rh2m_min": 74.54,
+        "rh2m_max": 93.09,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.9341,
+        "latitude": -0.5669
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.522,
+          -0.397
+        ]
+      },
+      "properties": {
+        "name": "Nyandarua",
+        "county": "Nyandarua",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 15.527,
+        "t2m_min": 14.66,
+        "t2m_max": 16.74,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 8.143,
+        "prectotcorr_min": 0.21,
+        "prectotcorr_max": 38.88,
+        "rh2m_days": 26,
+        "rh2m_mean": 83.95,
+        "rh2m_min": 77.74,
+        "rh2m_max": 89.09,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 36.522,
+        "latitude": -0.397
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.95,
+          -0.4213
+        ]
+      },
+      "properties": {
+        "name": "Nyeri",
+        "county": "Nyeri",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 15.738,
+        "t2m_min": 14.67,
+        "t2m_max": 16.91,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 5.932,
+        "prectotcorr_min": 0.99,
+        "prectotcorr_max": 18.31,
+        "rh2m_days": 26,
+        "rh2m_mean": 85.916,
+        "rh2m_min": 80.24,
+        "rh2m_max": 89.87,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 36.95,
+        "latitude": -0.4213
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.9541,
+          1.2155
+        ]
+      },
+      "properties": {
+        "name": "Samburu",
+        "county": "Samburu",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 22.426,
+        "t2m_min": 21.59,
+        "t2m_max": 23.29,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 2.608,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 13.46,
+        "rh2m_days": 26,
+        "rh2m_mean": 64.122,
+        "rh2m_min": 54.26,
+        "rh2m_max": 76.71,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 36.9541,
+        "latitude": 1.2155
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.2871,
+          0.0626
+        ]
+      },
+      "properties": {
+        "name": "Siaya",
+        "county": "Siaya",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 22.523,
+        "t2m_min": 19.01,
+        "t2m_max": 23.38,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 7.361,
+        "prectotcorr_min": 0.46,
+        "prectotcorr_max": 46.1,
+        "rh2m_days": 26,
+        "rh2m_mean": 76.689,
+        "rh2m_min": 69.76,
+        "rh2m_max": 89.69,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.2871,
+        "latitude": 0.0626
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.5565,
+          -3.3956
+        ]
+      },
+      "properties": {
+        "name": "Taita-Taveta",
+        "county": "Taita-Taveta",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 23.555,
+        "t2m_min": 22.61,
+        "t2m_max": 24.48,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.439,
+        "prectotcorr_min": 0.02,
+        "prectotcorr_max": 8.98,
+        "rh2m_days": 26,
+        "rh2m_mean": 79.786,
+        "rh2m_min": 75.7,
+        "rh2m_max": 87.8,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 38.5565,
+        "latitude": -3.3956
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6518,
+          -1.6518
+        ]
+      },
+      "properties": {
+        "name": "Tana River",
+        "county": "Tana River",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 27.072,
+        "t2m_min": 26.22,
+        "t2m_max": 27.65,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.625,
+        "prectotcorr_min": 0.03,
+        "prectotcorr_max": 7.34,
+        "rh2m_days": 26,
+        "rh2m_mean": 70.154,
+        "rh2m_min": 63.79,
+        "rh2m_max": 79.77,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 39.6518,
+        "latitude": -1.6518
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7238,
+          -0.2965
+        ]
+      },
+      "properties": {
+        "name": "Tharaka-Nithi",
+        "county": "Tharaka-Nithi",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.461,
+        "t2m_min": 18.53,
+        "t2m_max": 20.29,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 3.053,
+        "prectotcorr_min": 0.66,
+        "prectotcorr_max": 8.21,
+        "rh2m_days": 26,
+        "rh2m_mean": 79.495,
+        "rh2m_min": 71.86,
+        "rh2m_max": 87.44,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 37.7238,
+        "latitude": -0.2965
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9507,
+          1.0567
+        ]
+      },
+      "properties": {
+        "name": "Trans Nzoia",
+        "county": "Trans Nzoia",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 18.455,
+        "t2m_min": 16.58,
+        "t2m_max": 19.16,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 6.413,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 32.94,
+        "rh2m_days": 26,
+        "rh2m_mean": 78.133,
+        "rh2m_min": 61.91,
+        "rh2m_max": 89.1,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.9507,
+        "latitude": 1.0567
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5658,
+          3.3122
+        ]
+      },
+      "properties": {
+        "name": "Turkana",
+        "county": "Turkana",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 28.37,
+        "t2m_min": 25.71,
+        "t2m_max": 29.56,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 2.025,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 7.49,
+        "rh2m_days": 26,
+        "rh2m_mean": 60.233,
+        "rh2m_min": 50.19,
+        "rh2m_max": 77.02,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 35.5658,
+        "latitude": 3.3122
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2698,
+          0.5143
+        ]
+      },
+      "properties": {
+        "name": "Uasin Gishu",
+        "county": "Uasin Gishu",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 18.848,
+        "t2m_min": 16.6,
+        "t2m_max": 19.69,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 6.977,
+        "prectotcorr_min": 0.06,
+        "prectotcorr_max": 18.01,
+        "rh2m_days": 26,
+        "rh2m_mean": 79.908,
+        "rh2m_min": 66.02,
+        "rh2m_max": 90.82,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 35.2698,
+        "latitude": 0.5143
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.725,
+          0.0768
+        ]
+      },
+      "properties": {
+        "name": "Vihiga",
+        "county": "Vihiga",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 19.828,
+        "t2m_min": 17.16,
+        "t2m_max": 20.53,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 10.495,
+        "prectotcorr_min": 0.15,
+        "prectotcorr_max": 44.75,
+        "rh2m_days": 26,
+        "rh2m_mean": 79.517,
+        "rh2m_min": 69.09,
+        "rh2m_max": 91.1,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 34.725,
+        "latitude": 0.0768
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.0573,
+          1.7471
+        ]
+      },
+      "properties": {
+        "name": "Wajir",
+        "county": "Wajir",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 28.182,
+        "t2m_min": 27.26,
+        "t2m_max": 28.81,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 1.704,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 8.78,
+        "rh2m_days": 26,
+        "rh2m_mean": 66.117,
+        "rh2m_min": 58.15,
+        "rh2m_max": 74.71,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 40.0573,
+        "latitude": 1.7471
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3905,
+          1.621
+        ]
+      },
+      "properties": {
+        "name": "West Pokot",
+        "county": "West Pokot",
+        "climate_start_date": "2026-05-01",
+        "climate_end_date": "2026-05-30",
+        "t2m_days": 26,
+        "t2m_mean": 24.225,
+        "t2m_min": 21.9,
+        "t2m_max": 25.81,
+        "prectotcorr_days": 26,
+        "prectotcorr_mean": 4.096,
+        "prectotcorr_min": 0.0,
+        "prectotcorr_max": 22.25,
+        "rh2m_days": 26,
+        "rh2m_mean": 65.562,
+        "rh2m_min": 50.31,
+        "rh2m_max": 83.41,
+        "tb_incidence_per_100k": 3.0,
+        "malaria_incidence_per_1000_at_risk": 74.1683085,
+        "hiv_prevalence_adults_15_49_percent": 0.0,
+        "population_total": 56432944,
+        "population_density_per_sq_km": 95.2681371231706,
+        "urban_population_percent": 31.8937831721599,
+        "basic_sanitation_percent": 40.8849654611543,
+        "basic_drinking_water_percent": 65.5965968528709,
+        "pm25_mean_annual_exposure": 24.3917906517518,
+        "longitude": 35.3905,
+        "latitude": 1.621
+      }
+    }
+  ]
+}

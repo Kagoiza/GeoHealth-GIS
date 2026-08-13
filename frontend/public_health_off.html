@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GeoHealth Public Health Official Dashboard</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+  </head>
+  <body>
+    <main class="dashboard-shell">
+      <aside class="side-panel">
+        <div class="brand-row">
+          <div class="brand-mark">GH</div>
+          <div>
+            <p class="eyebrow">Public Health Official</p>
+            <h1>GeoHealth Operations</h1>
+          </div>
+        </div>
+
+        <nav class="view-tabs" aria-label="Dashboard views">
+          <button class="tab-button active" type="button" data-view="mapView">Maps</button>
+          <button class="tab-button" type="button" data-view="surveillanceView">Surveillance</button>
+          <button class="tab-button" type="button" data-view="reportView">Reports</button>
+        </nav>
+
+        <section class="control-group">
+          <h2>Filters</h2>
+          <label for="diseaseFilter">Disease type</label>
+          <select id="diseaseFilter">
+            <option value="malaria_incidence_per_1000_at_risk">Malaria</option>
+            <option value="tb_incidence_per_100k">Tuberculosis</option>
+            <option value="hiv_prevalence_adults_15_49_percent">HIV</option>
+          </select>
+
+          <label for="countyFilter">County</label>
+          <select id="countyFilter">
+            <option value="all">All counties</option>
+          </select>
+        </section>
+
+        <section class="control-group">
+          <h2>Map Layers</h2>
+          <label class="check-row"><input type="checkbox" id="heatToggle" checked> Heatmap KDE</label>
+          <label class="check-row"><input type="checkbox" id="clusterToggle" checked> Marker clusters</label>
+          <label class="check-row"><input type="checkbox" id="intensityToggle" checked> County boundaries (choropleth)</label>
+        </section>
+
+        <button class="secondary-button" id="signOutButton" type="button">Sign out</button>
+      </aside>
+
+        <section class="main-panel">
+        <header class="dashboard-header">
+          <div>
+            <p class="eyebrow">County Surveillance</p>
+            <h2 id="viewTitle">Disease Maps</h2>
+          </div>
+          <div class="summary-strip">
+            <article>
+              <strong id="countyCount">0</strong>
+              <span>Visible counties</span>
+            </article>
+            <article>
+              <strong id="riskAverage">-</strong>
+              <span>Average intensity</span>
+            </article>
+            <article>
+              <strong id="topCounty">-</strong>
+              <span>Highest priority</span>
+            </article>
+          </div>
+        </header>
+
+        <section class="monitor-grid" aria-label="Disease monitoring summary">
+          <article class="monitor-card">
+            <span>Total Active Cases</span>
+            <strong id="activeCaseCount">0</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Disease Trends</span>
+            <strong id="trendSignal">-</strong>
+          </article>
+          <article class="monitor-card">
+            <span>High Risk Counties</span>
+            <strong id="highRiskCountyCount">0</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Population Affected</span>
+            <strong id="populationAffected">-</strong>
+          </article>
+          <article class="monitor-card">
+            <span>Recent Outbreaks</span>
+            <strong id="recentOutbreakCount">0</strong>
+          </article>
+        </section>
+
+        <section class="alert-banner" id="intensityAlert" aria-live="polite">
+          Monitoring disease intensity and outbreak changes.
+        </section>
+
+        <section id="mapView" class="view-panel active">
+          <div class="map-layout">
+            <section class="map-card">
+              <div id="publicHealthMap" aria-label="Public health disease map"></div>
+              <div class="map-legend" id="mapLegend"></div>
+            </section>
+
+            <aside class="insight-panel">
+              <section>
+                <h3 id="selectedCountyName">County profile</h3>
+                <p id="selectedCountySummary" class="muted">Select a county marker or filter to inspect local risk signals.</p>
+                <div class="metric-grid" id="countyMetrics"></div>
+              </section>
+
+              <section>
+                <h3>Priority Counties</h3>
+                <div class="priority-list" id="priorityList"></div>
+              </section>
+            </aside>
+          </div>
+        </section>
+
+        <section id="surveillanceView" class="view-panel">
+          <div class="surveillance-grid">
+            <article class="report-card">
+              <div class="card-heading">
+                <h3>Report Disease Case</h3>
+                <span>Validated against schema</span>
+              </div>
+              <form class="report-form" id="caseReportForm">
+                <label>Disease
+                  <select name="disease_name" required>
+                    <option value="Malaria">Malaria</option>
+                    <option value="Tuberculosis">Tuberculosis</option>
+                    <option value="HIV">HIV</option>
+                  </select>
+                </label>
+                <label>County
+                  <select name="county" id="caseCountySelect" required></select>
+                </label>
+                <label>Sub-county
+                  <input name="sub_county" type="text" autocomplete="off">
+                </label>
+                <label>Status
+                  <select name="status" required>
+                    <option value="suspected">Suspected</option>
+                    <option value="confirmed">Confirmed</option>
+                    <option value="recovered">Recovered</option>
+                    <option value="deceased">Deceased</option>
+                  </select>
+                </label>
+                <label>Report date
+                  <input name="date_reported" id="caseReportDate" type="date" required>
+                </label>
+                <button class="primary-button" type="submit">Submit case</button>
+                <p class="form-status" id="caseFormStatus"></p>
+              </form>
+            </article>
+
+            <article class="report-card">
+              <div class="card-heading">
+                <h3>Report Outbreak</h3>
+                <span>Creates dashboard alert</span>
+              </div>
+              <form class="report-form" id="outbreakReportForm">
+                <label>Disease
+                  <select name="disease_name" required>
+                    <option value="Malaria">Malaria</option>
+                    <option value="Tuberculosis">Tuberculosis</option>
+                    <option value="HIV">HIV</option>
+                  </select>
+                </label>
+                <label>County
+                  <select name="county" id="outbreakCountySelect" required></select>
+                </label>
+                <label>Alert level
+                  <select name="alert_level" required>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                    <option value="critical">Critical</option>
+                    <option value="low">Low</option>
+                  </select>
+                </label>
+                <label class="full-field">Alert message
+                  <textarea name="message" rows="4" required></textarea>
+                </label>
+                <button class="primary-button" type="submit">Submit outbreak</button>
+                <p class="form-status" id="outbreakFormStatus"></p>
+              </form>
+            </article>
+
+            <article class="report-card wide">
+              <div class="card-heading">
+                <h3>Outbreak and Intensity Alerts</h3>
+                <span id="alertStatus">Monitoring</span>
+              </div>
+              <div class="recent-list" id="surveillanceAlerts"></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="reportView" class="view-panel">
+          <div class="report-grid">
+            <article class="report-card wide report-actions">
+              <div>
+                <h3>Printable Public Officer Report</h3>
+                <span>Print or save this dashboard view as PDF</span>
+              </div>
+              <button class="primary-button" id="printReportButton" type="button">Print PDF</button>
+            </article>
+
+            <article class="report-card wide">
+              <div class="card-heading">
+                <h3>Weekly Summary</h3>
+                <span id="reportPeriod">Current reporting window</span>
+              </div>
+              <canvas id="weeklyChart" height="110"></canvas>
+            </article>
+
+            <article class="report-card">
+              <div class="card-heading">
+                <h3>Disease Mix</h3>
+                <span>Indexed signals</span>
+              </div>
+              <canvas id="diseaseChart" height="125"></canvas>
+            </article>
+
+            <article class="report-card">
+              <div class="card-heading">
+                <h3>Recent Reports</h3>
+                <span id="dataStatus">Loading</span>
+              </div>
+              <div class="recent-list" id="recentReports"></div>
+            </article>
+
+            <article class="report-card wide">
+              <div class="card-heading">
+                <h3>Summary</h3>
+                <span id="databaseStatus">Loading database</span>
+              </div>
+              <div class="database-summary" id="databaseSummary"></div>
+            </article>
+
+            <article class="report-card wide">
+              <div class="card-heading">
+                <h3>County Ranking</h3>
+                <span>Estimated disease intensity</span>
+              </div>
+              <canvas id="rankingChart" height="120"></canvas>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>
